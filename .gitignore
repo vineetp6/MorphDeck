@@ -1,0 +1,35 @@
+# Dependencies (usually 500MB - 1GB+)
+node_modules/
+
+# Build & Packaging Outputs (usually 500MB - 1GB+)
+dist/
+build/
+out/
+release/
+*.exe
+*.zip
+*.blockmap
+*.yml.bak
+
+# Temporary Conversion / Upload Files
+uploads/
+temp/
+tmp/
+converted/
+
+# Python / Sidecar (if used)
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Logs & Environment
+*.log
+npm-debug.log*
+.env
+.env.local
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/

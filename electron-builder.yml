@@ -1,0 +1,33 @@
+appId: com.morphdeck.app
+productName: MorphDeck
+directories:
+  output: release
+files:
+  - dist/**
+  - package.json
+  - assets/icon.*
+  - node_modules/**
+asar: true
+asarUnpack:
+  - node_modules/sharp/**
+  - node_modules/@img/**
+  - node_modules/@resvg/**
+  - node_modules/@napi-rs/**
+win:
+  executableName: MorphDeck
+  icon: assets/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: zip
+      arch:
+        - x64
+  artifactName: MorphDeck-${version}-win-x64.${ext}
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  installerIcon: assets/icon.ico
+  uninstallerIcon: assets/icon.ico
+  artifactName: MorphDeck-Setup-${version}.${ext}
